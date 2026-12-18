@@ -49,7 +49,7 @@ Funciona de dois jeitos:
    git clone https://github.com/diguinho395/Minhas-Finan-as.git
    ```
 
-2. Abra `minhas-financas/login.html` no navegador, crie uma conta e use.
+2. Abra `cd..` no navegador, crie uma conta e use.
 
 Se o navegador reclamar ao abrir direto do disco, sirva a pasta com um servidor local:
 
